@@ -43,7 +43,7 @@ const webhookLimiter = rateLimit({
 
 const zeldaLoginLimiter = rateLimit({
     windowMs: 15 * 60 * 1000,
-    max: 10,
+    max: 80,
     standardHeaders: true,
     legacyHeaders: false,
     skipSuccessfulRequests: true,
@@ -52,7 +52,7 @@ const zeldaLoginLimiter = rateLimit({
 
 const zeldaRegenerateLimiter = rateLimit({
     windowMs: 60 * 60 * 1000,
-    max: 10,
+    max: 100,
     standardHeaders: true,
     legacyHeaders: false,
 });
